@@ -99,7 +99,7 @@ if (adminCount.count === 0) {
 const productCount = db.prepare('SELECT count(*) as count FROM products').get() as { count: number };
 if (productCount.count === 0) {
   const initialProducts = [
-    { name: 'Golden Solitaire Ring', category: 'Rings', price: 1200, description: 'Elegant 18k gold ring with a brilliant solitaire diamond.', image: 'https://picsum.photos/seed/ring1/400/400', stock: 10 },
+    { name: 'Golden Solitaire Ring', category: 'Rings', price: 1200, description: 'Elegant 18k gold ring with a brilliant solitaire diamond.', image: '/images/golden-ring.jpg', stock: 10 },
     { name: 'Pearl Drop Earrings', category: 'Earrings', price: 450, description: 'Classic freshwater pearl earrings with gold accents.', image: 'https://picsum.photos/seed/earring1/400/400', stock: 15 },
     { name: 'Diamond Tennis Bracelet', category: 'Bracelets', price: 2500, description: 'Stunning bracelet featuring a row of sparkling diamonds.', image: 'https://picsum.photos/seed/bracelet1/400/400', stock: 5 },
     { name: 'Emerald Pendant Necklace', category: 'Necklaces', price: 1800, description: 'Deep green emerald pendant on a delicate gold chain.', image: 'https://picsum.photos/seed/necklace1/400/400', stock: 8 },

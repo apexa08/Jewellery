@@ -9,7 +9,7 @@ const Home: React.FC = () => {
   const featuredProducts = products.slice(0, 4);
 
   const categories = [
-    { name: 'Rings', image: 'https://picsum.photos/seed/ring-cat/600/800' },
+    { name: 'Rings', image: '/images/rings-category.jpg' },
     { name: 'Necklaces', image: 'https://picsum.photos/seed/neck-cat/600/800' },
     { name: 'Earrings', image: 'https://picsum.photos/seed/ear-cat/600/800' },
     { name: 'Bracelets', image: 'https://picsum.photos/seed/brace-cat/600/800' },
@@ -21,7 +21,7 @@ const Home: React.FC = () => {
       <section className="relative h-[90vh] flex items-center overflow-hidden bg-neutral-900">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://picsum.photos/seed/jewellery-hero/1920/1080?blur=2"
+            src="/images/hero-jewellery.jpg"
             alt="Luxury Jewellery"
             className="w-full h-full object-cover opacity-40 scale-105 animate-pulse"
             referrerPolicy="no-referrer"
